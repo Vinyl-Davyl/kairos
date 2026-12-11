@@ -1,4 +1,4 @@
-# Chronos
+# kairos
 
 Small, dependency-free examples for working with **event streams**: data that arrives
 late, twice, or out of order, where you still need the correct current state.
@@ -36,9 +36,9 @@ One pass over the events, keeping only the newest event seen so far for each ent
 
 ### Complexity
 
-| | |
-|---|---|
-| Time | O(n), a single pass |
+|        |                                                                                                  |
+| ------ | ------------------------------------------------------------------------------------------------ |
+| Time   | O(n), a single pass                                                                              |
 | Memory | O(s), where s is the number of distinct entities (one event kept per entity, not the whole list) |
 
 It accepts any iterable, so it also works on a stream or generator without loading all events into memory.
